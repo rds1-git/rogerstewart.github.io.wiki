@@ -15,7 +15,7 @@
         <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&family=Happy+Monkey&family=Montserrat:ital,
         wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Ysabeau+SC:wght@1..1000&display=swap" rel="stylesheet">
 
-        <title>"Project: Recipe book-01"</title>
+        <!-- <title>"Project: Recipe book-01"</title> -->
         <meta charset="utf-8">
         <style>
         
